@@ -169,5 +169,3 @@ while True:
 
 print(f"Side length: {len(solution_grid)}") 
 print(f"Number at the center of the square grid: {solution_number}")
-
-
